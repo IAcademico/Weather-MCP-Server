@@ -1,0 +1,20 @@
+{
+  "name": "mcp-weather-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "scan": "node node_modules/vmvv/lib/project_files.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.1",
+    "@types/node": "^24.9.1",
+    "vmvv": "^2.7.4",
+    "zod": "^3.25.76"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "my-weather-server": {
+      "type": "stdio",
+      "command": "powershell.exe",
+      "args": [
+        "-Command",
+        "npx -y tsx main.ts" // Aquí solo necesitas la ruta relativa porque `cwd` funciona
+      ],
+      "cwd": "${workspaceFolder}" 
+    }
+  }
+}
